@@ -1,209 +1,573 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171714">
-<meta name="description" content="Pizzaria Dom Ribeiro em Jandira. Pizzas e sabores especiais na Rua Guarujá, 491, Vila São Nicolau.">
-<title>Dom Ribeiro Pizzaria | Jandira</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#381263">
+  <title>Dom Ribeiro Pizzaria | Jandira</title>
 
-<style>
-:root{--ink:#211f1a;--cream:#f5f0e6;--red:#b83b26;--gold:#dcaa56;--green:#314b39}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
-.top{background:#171714;color:#f8f3e9;font-size:13px;padding:10px 0}
-.top .wrap{display:flex;justify-content:space-between}
-.nav{background:#211f1a;color:#fff;padding:20px 0;border-top:1px solid #343128}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between}
-.brand{font-family:'Playfair Display',serif;font-size:25px;line-height:1}
-.brand span{color:var(--gold)}
-.brand small{font:600 9px 'DM Sans';letter-spacing:3px;display:block;margin-top:7px;color:#c8c2b7}
-.links{display:flex;gap:30px;align-items:center;font-size:14px}
-.links a:hover{color:var(--gold)}
-.order{background:var(--red);padding:12px 18px;border-radius:4px;color:white;font-weight:700}
-.hero{min-height:590px;display:grid;align-items:center;color:white;background:linear-gradient(90deg,rgba(18,19,14,.84),rgba(18,19,14,.08)),url('images/salao.jpg') center/cover}
-.hero-content{padding:88px 0;max-width:640px}
-.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700}
-.hero h1{font:800 clamp(48px,7vw,82px)/.99 'Playfair Display',serif;margin:18px 0}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{font-size:17px;line-height:1.7;color:#eee9de;max-width:490px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:4px;font-weight:700}
-.btn-primary{background:var(--red);color:#fff}
-.btn-outline{border:1px solid #ffffff99;color:#fff}
-.facts{background:#fff;box-shadow:0 10px 32px #34291410}
-.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0}
-.fact{padding:7px 22px;border-right:1px solid #e9e3d8}
-.fact:last-child{border:0}
-.fact b{display:block;font-size:14px}
-.fact span{font-size:12px;color:#746f64}
-.section{padding:82px 0}
-.section-head{text-align:center;max-width:640px;margin:0 auto 35px}
-.section-head h2{font:700 clamp(34px,4.5vw,48px)/1.08 'Playfair Display';margin:11px 0}
-.section-head p{color:#777165;line-height:1.7}
-.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.dish{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 8px 24px #34291410}
-.dish img{width:100%;height:218px;object-fit:cover;display:block}
-.dish-body{padding:19px 20px 22px}
-.dish h3{font:700 22px 'Playfair Display';margin:0 0 7px}
-.dish p{color:#777165;font-size:14px;line-height:1.55;margin:0}
-.dish-tag{color:var(--red);font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:8px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;background:#e9e2d5}
-.about-img{height:450px;width:100%;object-fit:cover;border-radius:6px}
-.about h2{font:700 44px/1.1 'Playfair Display';margin:14px 0}
-.about p{line-height:1.8;color:#696459}
-.quote{font:600 19px/1.5 'Playfair Display';border-left:3px solid var(--gold);padding-left:17px;margin-top:25px}
-.visit{background:var(--green);color:#fff;padding:70px 0}
-.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-.visit h2{font:700 42px 'Playfair Display';margin:12px 0}
-.visit p{color:#e2e7dd;line-height:1.8}
-.visit .eyebrow{color:#f0c779}
-.address{font-size:19px;color:#fff!important;font-weight:600}
-.map{border:0;width:100%;height:310px;border-radius:6px}
-.footer{background:#171714;color:#c7c1b5;padding:25px 0;font-size:12px}
-.footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.creator{color:#dcaa56;font-weight:700;letter-spacing:.3px}
-.mobile-cta{display:none}
+  <style>
+    :root {
+      --roxo: #60269b;
+      --escuro: #30104f;
+      --claro: #f3ebfc;
+      --branco: #ffffff;
+      --texto: #29173a;
+      --suave: #675774;
+    }
 
-@media(max-width:760px){
-  .top .wrap{justify-content:center}
-  .top .wrap span:last-child{display:none}
-  .nav{padding:16px 0}
-  .links{gap:14px}
-  .links>a:not(.order){display:none}
-  .hero{min-height:570px;background-position:58% center}
-  .hero-content{padding:74px 0}
-  .hero p{font-size:16px}
-  .facts .wrap{grid-template-columns:1fr;padding:8px 0}
-  .fact{border:0;border-bottom:1px solid #e9e3d8;padding:12px 5px}
-  .fact:last-child{border:0}
-  .section{padding:62px 0}
-  .menu-grid{grid-template-columns:1fr;gap:14px}
-  .dish{display:grid;grid-template-columns:38% 1fr}
-  .dish img{height:100%;min-height:170px}
-  .dish-body{padding:17px 14px}
-  .dish h3{font-size:19px}
-  .about{grid-template-columns:1fr;gap:28px}
-  .about-img{height:300px}
-  .about h2{font-size:37px}
-  .visit .wrap{grid-template-columns:1fr;gap:25px}
-  .visit h2{font-size:36px}
-  .map{height:260px}
-  .mobile-cta{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:5;box-shadow:0 8px 30px #0004}
-  .mobile-cta .btn{width:100%}
-  body{padding-bottom:70px}
-}
-</style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--branco);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    .topo {
+      background: var(--escuro);
+      color: white;
+      text-align: center;
+      padding: 8px;
+      font-size: 13px;
+    }
+
+    header {
+      background: var(--roxo);
+      color: white;
+      padding: 17px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .marca {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-family: Georgia, serif;
+      font-size: 29px;
+      font-weight: bold;
+      line-height: 1;
+    }
+
+    .marca small {
+      display: block;
+      font: 700 10px Arial, sans-serif;
+      letter-spacing: 4px;
+      margin-top: 5px;
+    }
+
+    .logo {
+      width: 43px;
+      height: 43px;
+      flex: none;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .botao {
+      display: inline-block;
+      background: var(--roxo);
+      color: white;
+      padding: 13px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    .botao:hover {
+      background: var(--escuro);
+    }
+
+    .branco {
+      background: white;
+      color: var(--escuro);
+    }
+
+    .branco:hover {
+      background: var(--claro);
+    }
+
+    .hero {
+      min-height: 510px;
+      display: grid;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(39, 9, 69, .96),
+          rgba(65, 18, 104, .77) 43%,
+          rgba(48, 16, 79, .12)
+        ),
+        url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=2000&q=85')
+        center / cover;
+    }
+
+    .hero-in {
+      padding: 75px 0;
+      max-width: 620px;
+    }
+
+    .selo {
+      display: inline-block;
+      border: 1px solid #ffffff80;
+      border-radius: 30px;
+      padding: 5px 13px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, p {
+      margin-top: 0;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, serif;
+      line-height: 1.12;
+    }
+
+    h1 {
+      font-size: clamp(46px, 7vw, 82px);
+      margin: 19px 0;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 490px;
+    }
+
+    .acoes {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .contorno {
+      border: 1px solid white;
+      background: transparent;
+      color: white;
+    }
+
+    .faixa {
+      background: var(--claro);
+    }
+
+    .fatos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 20px 0;
+    }
+
+    .fato {
+      padding: 8px 18px;
+      border-right: 1px solid #d8c5ec;
+    }
+
+    .fato:last-child {
+      border: 0;
+    }
+
+    .fato b, .fato span {
+      display: block;
+    }
+
+    .fato span {
+      font-size: 13px;
+      color: var(--suave);
+    }
+
+    section {
+      scroll-margin-top: 15px;
+    }
+
+    .secao {
+      padding: 70px 0;
+    }
+
+    .centro {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 30px;
+    }
+
+    .rotulo {
+      color: var(--roxo);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: clamp(33px, 4.5vw, 48px);
+      margin: 10px 0 15px;
+      color: var(--escuro);
+    }
+
+    .centro p, .texto p {
+      color: var(--suave);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #e4d8ee;
+      border-radius: 14px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 8px 22px #30104f12;
+      transition: transform .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-in {
+      padding: 20px;
+    }
+
+    .card h3 {
+      color: var(--escuro);
+      font-size: 23px;
+      margin: 0 0 8px;
+    }
+
+    .card p {
+      color: var(--suave);
+      font-size: 15px;
+      margin: 0;
+    }
+
+    .casa {
+      background: var(--claro);
+    }
+
+    .duas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .foto {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .visita {
+      background: var(--escuro);
+      color: white;
+    }
+
+    .visita h2, .visita .rotulo {
+      color: white;
+    }
+
+    .mapa {
+      border: 0;
+      width: 100%;
+      height: 300px;
+      border-radius: 14px;
+    }
+
+    footer {
+      background: #210b35;
+      color: white;
+      padding: 25px 0;
+      font-size: 13px;
+    }
+
+    .rodape {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px 22px;
+      flex-wrap: wrap;
+    }
+
+    .credito {
+      font-weight: bold;
+    }
+
+    .aviso {
+      color: #ded0eb;
+      width: 100%;
+      margin: 0;
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        flex-wrap: wrap;
+      }
+
+      .nav nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 440px;
+        background-position: 60% center;
+      }
+
+      .hero-in {
+        padding: 55px 0;
+      }
+
+      .fatos, .cards, .duas {
+        grid-template-columns: 1fr;
+      }
+
+      .fato {
+        border: 0;
+        border-bottom: 1px solid #d8c5ec;
+      }
+
+      .fato:last-child {
+        border: 0;
+      }
+
+      .secao {
+        padding: 48px 0;
+      }
+
+      .duas {
+        gap: 24px;
+      }
+
+      .foto {
+        height: 250px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<div class="top">
-  <div class="wrap">
-    <span>Jandira · Vila São Nicolau</span>
-    <span>Uma boa pizza reúne todo mundo.</span>
+  <div class="topo">
+    Pizzaria Dom Ribeiro · Jandira, SP
   </div>
-</div>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#inicio">Dom <span>Ribeiro</span><small>PIZZARIA</small></a>
-    <nav class="links">
-      <a href="#cardapio">Cardápio</a>
-      <a href="#historia">Nossa casa</a>
-      <a href="#visite">Onde estamos</a>
-      <a class="order" href="tel:+551142060705">Peça pelo telefone</a>
-    </nav>
-  </div>
-</header>
+  <header>
+    <div class="wrap nav">
+      <a class="marca" href="#inicio">
+        <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="white"/>
+          <path d="M12 11 Q26 7 37 18 L17 39Z" fill="#60269b"/>
+          <path d="M12 11 Q26 7 37 18" fill="none"
+            stroke="#30104f" stroke-width="4" stroke-linecap="round"/>
+          <g fill="white">
+            <circle cx="22" cy="17" r="2.5"/>
+            <circle cx="27" cy="23" r="2.5"/>
+            <circle cx="19" cy="29" r="2.5"/>
+          </g>
+        </svg>
+        <span>Dom Ribeiro<small>PIZZARIA</small></span>
+      </a>
 
-<main>
-  <section class="hero" id="inicio">
-    <div class="wrap">
-      <div class="hero-content">
-        <div class="eyebrow">Tradição de bairro, sabor de verdade</div>
-        <h1>Seu pedaço<br>de <em>felicidade.</em></h1>
-        <p>Pizzas feitas para compartilhar, boas conversas e noites que pedem só mais uma fatia. Estamos em Jandira, pertinho de você.</p>
-        <div class="buttons">
-          <a class="btn btn-primary" href="tel:+551142060705">☎ &nbsp; Ligue e peça: (11) 4206-0705</a>
-          <a class="btn btn-outline" href="#cardapio">Conheça a casa ↓</a>
+      <nav aria-label="Navegação principal">
+        <a href="#pizzas">Pizzas</a>
+        <a href="#casa">A casa</a>
+        <a href="#visite">Localização</a>
+        <a class="botao branco" href="tel:+551142060705">Ligar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div class="hero-in">
+          <span class="selo">Dom Ribeiro · Jandira</span>
+          <h1>Pizza boa é para compartilhar.</h1>
+          <p>
+            Conheça a Pizzaria Dom Ribeiro. Consulte os sabores
+            e faça seu pedido pelo telefone.
+          </p>
+          <div class="acoes">
+            <a class="botao branco" href="tel:+551142060705">
+              Ligue e peça
+            </a>
+            <a class="botao contorno" href="#pizzas">
+              Ver pizzas
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="faixa">
+      <div class="wrap fatos">
+        <div class="fato">
+          <b>Dom Ribeiro</b>
+          <span>Pizzaria em Jandira</span>
+        </div>
+        <div class="fato">
+          <b>Rua Guarujá, 491</b>
+          <span>Vila São Nicolau</span>
+        </div>
+        <div class="fato">
+          <b>(11) 4206-0705</b>
+          <span>Telefone para pedidos</span>
         </div>
       </div>
     </div>
-  </section>
 
-  <section class="facts">
-    <div class="wrap">
-      <div class="fact"><b>🍕 Feita para compartilhar</b><span>Sabores clássicos e especiais</span></div>
-      <div class="fact"><b>📍 No coração de Jandira</b><span>Rua Guarujá, Vila São Nicolau</span></div>
-      <div class="fact"><b>☎ Faça seu pedido</b><span>(11) 4206-0705</span></div>
-    </div>
-  </section>
+    <section class="secao" id="pizzas">
+      <div class="wrap">
+        <div class="centro">
+          <div class="rotulo">Pizzas</div>
+          <h2>Um convite ao sabor</h2>
+          <p>
+            Veja imagens ilustrativas e consulte a pizzaria
+            para conhecer os sabores, tamanhos e preços disponíveis.
+          </p>
+        </div>
 
-  <section class="section" id="cardapio">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Da nossa cozinha</div>
-        <h2>Tem sabor para todo mundo</h2>
-        <p>Um gostinho do que você encontra por aqui. Consulte a casa para ver o cardápio completo, tamanhos e valores do dia.</p>
+        <div class="cards">
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85"
+              alt="Pizza de queijo ilustrativa"
+              loading="lazy">
+            <div class="card-in">
+              <h3>Pizza de queijo</h3>
+              <p>Consulte a disponibilidade de sabores com queijo.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=85"
+              alt="Pizza sendo compartilhada"
+              loading="lazy">
+            <div class="card-in">
+              <h3>Para compartilhar</h3>
+              <p>Peça informações sobre os tamanhos disponíveis.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=85"
+              alt="Pizza com coberturas variadas"
+              loading="lazy">
+            <div class="card-in">
+              <h3>Sabores especiais</h3>
+              <p>Ligue para consultar as opções da casa.</p>
+            </div>
+          </article>
+        </div>
       </div>
-      <div class="menu-grid">
-        <article class="dish">
-          <img src="images/pizza-queijo.jpg" alt="Pizza assada com queijo e ingredientes frescos">
-          <div class="dish-body"><div class="dish-tag">Queridinha da casa</div><h3>À moda</h3><p>Uma combinação caprichada de sabores para agradar a mesa toda.</p></div>
-        </article>
-        <article class="dish">
-          <img src="images/pizza-azeitonas.jpg" alt="Pizza com azeitonas">
-          <div class="dish-body"><div class="dish-tag">Clássico irresistível</div><h3>Quatro queijos</h3><p>Cremosa, douradinha e cheia de sabor em cada pedaço.</p></div>
-        </article>
-        <article class="dish">
-          <img src="images/pizza-doce.jpg" alt="Pizza doce de chocolate">
-          <div class="dish-body"><div class="dish-tag">Para fechar com chave de ouro</div><h3>Chocolate</h3><p>Porque sempre cabe uma sobremesa depois da pizza.</p></div>
-        </article>
+    </section>
+
+    <section class="secao casa" id="casa">
+      <div class="wrap duas">
+        <img
+          class="foto"
+          src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85"
+          alt="Imagem ilustrativa de pizza perto de um forno"
+          loading="lazy">
+
+        <div class="texto">
+          <div class="rotulo">A pizzaria</div>
+          <h2>Conheça a Dom Ribeiro</h2>
+          <p>
+            Estamos em Jandira, na Rua Guarujá, 491.
+            Entre em contato para consultar o cardápio
+            e os horários de atendimento.
+          </p>
+          <a class="botao" href="#visite">Ver localização</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="about" id="historia">
-    <div class="wrap" style="display:contents">
-      <div><img class="about-img" src="images/fachada.jpg" alt="Fachada da Pizzaria Dom Ribeiro"></div>
-      <div>
-        <div class="eyebrow">A casa Dom Ribeiro</div>
-        <h2>Pizza boa tem gosto de encontro.</h2>
-        <p>A Dom Ribeiro é aquele lugar de bairro para reunir a família, encontrar os amigos e aproveitar uma pizza bem feita. Um ambiente acolhedor e sabores para deixar a noite mais gostosa.</p>
-        <div class="quote">“Tudo posso naquele que me fortalece.”<br><small style="font:500 12px 'DM Sans';color:#777165">Filipenses 4:13</small></div>
+    <section class="secao visita" id="visite">
+      <div class="wrap duas">
+        <div>
+          <div class="rotulo">Onde estamos</div>
+          <h2>Venha nos visitar</h2>
+          <p>
+            Rua Guarujá, 491<br>
+            Vila São Nicolau · Jandira, SP
+          </p>
+          <a class="botao branco" href="tel:+551142060705">
+            Ligar para (11) 4206-0705
+          </a>
+        </div>
+
+        <iframe
+          class="mapa"
+          title="Mapa da Rua Guarujá, 491, Jandira"
+          loading="lazy"
+          src="https://maps.google.com/maps?q=Rua%20Guaruj%C3%A1%2C%20491%2C%20Jandira%20SP&amp;z=15&amp;output=embed">
+        </iframe>
       </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap rodape">
+      <span>© Dom Ribeiro Pizzaria</span>
+      <span class="credito">
+        Site criado por KeraunyxHost / CaioWebsites
+      </span>
+      <p class="aviso">
+        Fotos ilustrativas. As imagens não representam
+        necessariamente os produtos ou o ambiente da pizzaria.
+      </p>
     </div>
-  </section>
-
-  <section class="visit" id="visite">
-    <div class="wrap">
-      <div>
-        <div class="eyebrow">Venha nos visitar</div>
-        <h2>Estamos pertinho.</h2>
-        <p class="address">Rua Guarujá, 491<br>Vila São Nicolau · Jandira – SP</p>
-        <p>Ligue para consultar o cardápio, os horários e as opções de pedido.</p>
-        <a class="btn btn-primary" href="tel:+551142060705">☎ &nbsp; (11) 4206-0705</a>
-      </div>
-      <iframe class="map" title="Mapa da Pizzaria Dom Ribeiro em Jandira" loading="lazy" src="https://maps.google.com/maps?q=Rua%20Guaruj%C3%A1%2C%20491%2C%20Jandira%20SP&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="wrap">
-    <span>© Dom Ribeiro Pizzaria · Jandira, SP</span>
-    <span>Rua Guarujá, 491 · Vila São Nicolau · (11) 4206-0705</span>
-    <span class="creator">Site criado por KeraunyxHost / CaioWebsites</span>
-  </div>
-</footer>
-
-<div class="mobile-cta">
-  <a class="btn btn-primary" href="tel:+551142060705">☎ &nbsp; Peça pelo telefone</a>
-</div>
+  </footer>
 </body>
 </html>
